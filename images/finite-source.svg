@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 208" role="img" aria-labelledby="title desc">
+<title id="title">Finite-source repair population</title><desc id="desc">The failure rate depends on the number of working machines; the repair rate depends on the smaller of the number down and the available workers.</desc>
+<rect width="540" height="208" rx="14" fill="#e9f6f8"/>
+<g stroke="#145f68" stroke-width="2" fill="white"><rect x="22" y="73" width="145" height="64" rx="8"/><rect x="373" y="73" width="145" height="64" rx="8"/>
+<path d="M167 87h204 l-9 -5m9 5l-9 5 M373 122H169l9 5m-9 -5l9 -5" fill="none"/></g>
+<g fill="#122e35" font-family="sans-serif" font-size="16" text-anchor="middle"><text x="95" y="101">N−n working</text><text x="445" y="101">n down</text><text x="270" y="73">Failures: (N−n)λ</text><text x="270" y="149">Repairs: min(n,c)μ</text><text x="270" y="182">The population N does not change</text></g>
+</svg>

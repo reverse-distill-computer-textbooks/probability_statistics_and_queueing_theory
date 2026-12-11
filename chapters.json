@@ -1,0 +1,52 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01-using-probability-to-evaluate-systems.md",
+    "title": "1. Using probability to evaluate systems",
+    "part": "Introduction"
+  },
+  {
+    "file": "chapters/02-probability-and-random-variables.md",
+    "title": "2. Probability and random variables",
+    "part": "I. Probability"
+  },
+  {
+    "file": "chapters/03-distributions-for-system-models.md",
+    "title": "3. Distributions for system models",
+    "part": "I. Probability"
+  },
+  {
+    "file": "chapters/04-stochastic-processes.md",
+    "title": "4. Stochastic processes: tracking the system through time",
+    "part": "I. Probability"
+  },
+  {
+    "file": "chapters/05-queueing-theory.md",
+    "title": "5. Queueing theory: choosing a single-station model",
+    "part": "II. Queueing theory"
+  },
+  {
+    "file": "chapters/06-computer-system-queues.md",
+    "title": "6. Queueing models of computer systems",
+    "part": "II. Queueing theory"
+  },
+  {
+    "file": "chapters/07-estimation.md",
+    "title": "7. Estimating quantities from measured runs",
+    "part": "III. Statistical inference"
+  },
+  {
+    "file": "chapters/08-hypothesis-testing.md",
+    "title": "8. Testing claims against observations",
+    "part": "III. Statistical inference"
+  },
+  {
+    "file": "chapters/back-matter.md",
+    "title": "References and appendices",
+    "part": "Back matter"
+  }
+]
